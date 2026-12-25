@@ -16,15 +16,7 @@
 
     <div class="wrapper">
         <div class="texts">
-            <div style="width: 100%;">
-                <textarea id="input" name="Text to inspect" placeholder="Paste your text here!"></textarea>
-                <div class="options">
-                    <input type="checkbox" id="caps" class="checkbox" onclick="swap(1)">
-                    <label for="caps">Only count capatalized letters</label> 
-                    <input type="checkbox" id="noCaps" class="checkbox" onclick="swap(0)">
-                    <label for="noCaps">Only count non-capatalized letters</label> 
-                </div>
-            </div>
+            <textarea id="input" name="Text to inspect" placeholder="Paste your text here!"></textarea>
             <input type="submit" class="submit" value="Count da letters!" onclick="update()">
         </div>
         <div id="diagram"></div>

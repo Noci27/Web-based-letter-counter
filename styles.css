@@ -1,6 +1,9 @@
 body{
     background-image: linear-gradient(rgb(97, 88, 166), rgb(161, 161, 161));
     margin: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
 }
 
 html{
@@ -18,10 +21,7 @@ html{
 }
 
 #diagram{
-    max-width: 66%;
-    height: 100%;
-    display: inline-block;
-    margin: 0 auto;
+    align-self: center;
     border: 3px solid rgb(48, 48, 48);
 }
 
@@ -29,10 +29,7 @@ html{
     display: inline-flex;
     flex-wrap: wrap;
     min-width: 33%;
-    width: 40%;
-    height: auto;
-    margin: 0 auto;
-    margin-right: 1em;
+    width: 50%;
 }
 
 #input{
@@ -40,8 +37,7 @@ html{
     width: 100%;
     border: 3px solid rgb(48, 48, 48);
     outline: none;
-    height: 9rem;
-    max-height: 30.063rem;
+    height: 80%;
     resize: vertical;
 }
 
@@ -49,15 +45,6 @@ html{
     color: hsl(0, 0%, 57%);
     font-weight: bold;
     font-style: italic;
-}
-
-.options{
-    margin-top: 1em;
-    width: 100%;
-    max-height: 1rem;
-    font-family: "Poetsen One";
-    color: hsl(0, 0%, 15%);
-    text-align: center;
 }
 
 .submit{
@@ -85,7 +72,7 @@ html{
 
 .wrapper{
     display: flex;
-    height: 100%;
-    margin: 0;
-    /* background-color: hsla(0, 0%, 77%, 0.284); */
+    flex-grow: 1;
+    justify-content: space-around;
+    /* background-color: hsla(138, 100%, 43%, 0.284); */
 }
