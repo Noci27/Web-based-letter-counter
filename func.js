@@ -1,6 +1,11 @@
+const whiteSpaceToggle = document.querySelector("#ignoreWhitespace");
+
 function countLetters(text){
     let characterCounts = new Map;
     for(let char of text){
+        if(whiteSpaceToggle.checked && char.trim() == ""){
+            continue;
+        }
         if(characterCounts.has(char)){
             characterCounts.set(char, characterCounts.get(char) + 1);
         }

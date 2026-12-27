@@ -17,6 +17,10 @@
     <div class="wrapper">
         <div class="texts">
             <textarea id="input" name="Text to inspect" placeholder="Paste your text here!"></textarea>
+            <div class="checkBoxContainer">
+                <input type="checkbox" id="ignoreWhitespace" switch onchange="update()">
+                <label for="ignoreWhitespace">Ignore Whitespace</label>
+            </div>
             <input type="submit" class="submit" value="Count da letters!" onclick="update()">
         </div>
         <div id="diagram"></div>
