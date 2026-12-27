@@ -14,8 +14,8 @@ function countLetters(text){
 function update(){
     let input = document.getElementById("input").value;
     let characterCounts = countLetters(input);
-    xArray = Array.from(characterCounts.keys()).sort((a,b)=>a.charCodeAt(0)-b.charCodeAt(0));
-    yArray = Array.from(characterCounts.values());
+    xArray = Array.from(characterCounts.keys()).sort((a,b)=>characterCounts.get(b) - characterCounts.get(a));
+    yArray = Array.from(characterCounts.values()).sort((a,b)=>b-a);
     data[0] = {
         x:xArray,
         y:yArray,
